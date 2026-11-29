@@ -4,3 +4,4 @@ function checkPos(num){
     return true;
 }
 console.log(checkPos(9));
+// this is correct
